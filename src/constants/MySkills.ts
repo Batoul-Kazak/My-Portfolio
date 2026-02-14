@@ -1,0 +1,17 @@
+export const MY_SKILLS = [
+    {id: "1", type: "web development", name: "HTML", estimation: 98},
+    {id: "2", type: "web development", name: "CSS", estimation: 75},
+    {id: "3", type: "web development", name: "Javascript", estimation: 85},
+    {id: "4", type: "web development", name: "Typescript", estimation: 75},
+    {id: "5", type: "web development", name: "Tailwind", estimation: 87},
+    {id: "6", type: "web development", name: "Responsive Design", estimation: 75},
+    {id: "7", type: "general", name: "Version Control", estimation: 70},
+    {id: "8", type: "general", name: "Problem Solving", estimation: 45},
+    {id: "9", type: "general", name: "Algorithms & DataStructures", estimation: 38},
+    {id: "10", type: "general", name: "C#", estimation: 70},
+    {id: "11", type: "general", name: "C++", estimation: 65},
+    {id: "12", type: "machine learning", name: "python", estimation: 80},
+    {id: "13", type: "machine learning", name: "Supervised Leaning", estimation: 30},
+    // {type: "web development", name: "", estimation: 95},
+    // {type: "web development", name: "", estimation: 95},
+]
