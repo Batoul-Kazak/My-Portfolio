@@ -21,12 +21,16 @@ export default function HeroSection() {
           Becholor Degree in Computer Science at Damascus University
         </h3>
         <p className="md:w-[75%] sm:w-[90%] sm:px-0 px-2 md:text-start md:text-xl text-center">
-          React Developer with an engineering focus on building efficient,
+          {/* React Developer with an engineering focus on building efficient,
           maintainable, and user-centric web applications using Typescript and
           Tailwind CSS. I approach development with an engineering mindset,
           prioritizing efficient, maintainable architecture over mere
           implementation. My focus is on solving real-world problems through
-          clean code, intuitive design, and rigorous project execution.
+          clean code, intuitive design, and rigorous project execution. */}
+          React Developer focused on building efficient, user-centric web
+          applications using TypeScript and Tailwind CSS. I blend elegant design
+          with robust functionality to deliver seamless, cross-device
+          experiences.
         </p>
         <div className="flex font-bold justify-between w-50">
           <a className="text-blue-700" href={MY_CONTACTS.github}>

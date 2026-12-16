@@ -1,13 +1,21 @@
 import React from "react";
 import { type CertificateType } from "./../../types/Certificate";
+import { motion } from "framer-motion";
 
 export default function CertificateCard({
   certificate,
 }: {
-  Certificate: CertificateType;
+  certificate: CertificateType;
 }) {
   return (
-    <div className="w-full max-w-2xl bg-white rounded-2xl border border-gray-200 shadow-lg overflow-hidden flex flex-col md:flex-row transition-all duration-300 hover:shadow-xl">
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: false, amount: 0.2 }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+      id="projects-overview"
+      className="w-full max-w-2xl bg-white rounded-2xl border border-gray-200 shadow-lg overflow-hidden flex flex-col md:flex-row transition-all duration-300 hover:shadow-xl"
+    >
       <div className="w-full md:w-1/3 bg-gradient-to-br from-slate-50 to-gray-100 flex items-center justify-center p-6 md:p-8 border-b md:border-b-0 md:border-r border-gray-100 relative">
         <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-indigo-500 to-transparent"></div>
 
@@ -67,6 +75,6 @@ export default function CertificateCard({
           </div>
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 }

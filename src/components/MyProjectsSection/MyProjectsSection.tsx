@@ -1,6 +1,6 @@
 import { useProjectFilters } from "../../hooks/useProjectFilters";
 import ProjectCard from "./ProjectCard/ProjectCard";
-import FilterControls from "./FilterControls";
+// import FilterControls from "./FilterControls";
 
 export default function MyProjectsSection() {
   const { filteredProjects } = useProjectFilters();

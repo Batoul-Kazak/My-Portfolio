@@ -1,4 +1,6 @@
-import Certificate from "./Certificate";
-export default function CertificateSection() {
-  return <Certificate />;
-}
+// import Certificate from "./Certificate";
+// export default function CertificateSection() {
+// return <div >
+//
+// </div>;
+// }
