@@ -1,0 +1,4 @@
+import Certificate from "./Certificate";
+export default function CertificateSection() {
+  return <Certificate />;
+}
