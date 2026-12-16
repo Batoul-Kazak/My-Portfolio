@@ -19,8 +19,8 @@ export const MY_SKILLS = [
     name: "Algorithms & DataStructures",
     estimation: 38,
   },
-  { id: "10", type: "general", name: "C#", estimation: 50 },
-  { id: "11", type: "general", name: "C++", estimation: 45 },
+  { id: "10", type: "general", name: "C#", estimation: 70 },
+  { id: "11", type: "general", name: "C++", estimation: 55 },
   { id: "12", type: "machine learning", name: "python", estimation: 80 },
   {
     id: "13",
