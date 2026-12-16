@@ -5,7 +5,7 @@ import SkillsAndTechnologies from "./components/SkillsAndTechnologies";
 import type { Project } from "../../../types/Project";
 import RatingSection from "./components/RatingSection";
 
-export default function ProjectCard({ project }: Project) {
+export default function ProjectCard({ project }: { project: Project }) {
   const { setExpandedProjectId, expandedProjectId } = useProjectFilters();
 
   const primaryLink =
